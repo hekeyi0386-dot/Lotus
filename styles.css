@@ -862,14 +862,14 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 }
 
 /* Utility bar color system: orange bar, original dark brand green content */
-.utility-bar { color: var(--forest); background: var(--orange); }
+.utility-bar { color: #F4EBDE; background: var(--orange); }
 .utility-link, .utility-location .utility-link, .utility-action, .account-display, .account-welcome,
-.account-sign-in, .utility-icon-button, .cart-button.utility-cart { color: var(--forest); }
+.account-sign-in, .utility-icon-button, .cart-button.utility-cart { color: #F4EBDE; }
 .utility-link:hover, .utility-location .utility-link:hover, .account-sign-in:hover,
-.utility-icon-button:hover, .cart-button.utility-cart:hover { color: var(--forest); opacity: .75; }
-.account-display-icon { border-color: var(--forest); }
-.lang-toggle { border-color: var(--forest); }
-.lang-toggle button { color: var(--forest); background: transparent; }
-.lang-toggle button:hover { background: rgba(var(--forest-rgb), .12); }
-.lang-toggle button[aria-pressed="true"] { color: var(--cream); background: var(--forest); }
-.lang-toggle button:focus-visible { outline-color: var(--forest); }
+.utility-icon-button:hover, .cart-button.utility-cart:hover { color: #F4EBDE; opacity: .75; }
+.account-display-icon { border-color: #F4EBDE; }
+.lang-toggle { border-color: #F4EBDE; }
+.lang-toggle button { color: #F4EBDE; background: transparent; }
+.lang-toggle button:hover { background: rgba(244, 235, 222, .16); }
+.lang-toggle button[aria-pressed="true"] { color: #F4EBDE; background: var(--forest); }
+.lang-toggle button:focus-visible { outline-color: #F4EBDE; }
