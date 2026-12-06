@@ -878,3 +878,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 /* Search button icon: beige, stroke weight matched to header icons (1.8px rendered) */
 .search-form button { color: #F4EBDE; }
 .search-form button svg { stroke-width: 2.4; }
+
+/* Language toggle: selected fill sits flush against the border; the container's overflow clips the corners */
+.lang-toggle { gap: 0; padding: 0; overflow: hidden; background: #F4EBDE; }
+.lang-toggle button { margin: 0; border: 0; border-radius: 0; background: var(--orange); }
+.lang-toggle button:hover { background: linear-gradient(rgba(244, 235, 222, .16), rgba(244, 235, 222, .16)), var(--orange); }
+.lang-toggle button[aria-pressed="true"] { background: #F4EBDE; }
+.lang-toggle button:focus-visible { outline-offset: -3px; }
