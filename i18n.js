@@ -5,7 +5,6 @@
 	const KEY = "lotus-lang";
 	const exact = {
 		// intro + header
-		"Welcome to Lotus!": "欢迎光临！",
 		"Sign In / Register": "登录 / 注册",
 		"Primary navigation": "主导航",
 		"Home": "首页", "Shop": "商城", "Deals": "优惠", "Visit Us": "到店光临",

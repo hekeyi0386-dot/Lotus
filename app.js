@@ -131,7 +131,7 @@ function header(activeRoute) {
 				<a class="utility-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Lotus+Food+Company%2C+1649+Penn+Ave%2C+Pittsburgh%2C+PA+15222" target="_blank" rel="noopener noreferrer" aria-label="Open 1649 Penn Ave in Google Maps (opens in a new tab)">${icon("pin")} 1649 Penn Ave</a>
 			</div>
 			<div class="utility-links">
-				<div class="account-display"><span class="account-display-icon">${icon("user")}</span><span class="account-display-copy"><span class="account-welcome">Welcome to Lotus!</span><span class="account-sign-in">Sign In / Register</span></span></div>
+				<div class="account-display"><span class="account-display-icon">${icon("user")}</span><span class="account-display-copy"><span class="account-sign-in">Sign In / Register</span></span></div>
 				<button class="utility-icon-button" type="button" aria-label="Wishlist" data-dialog="wishlist">${icon("heart")}</button>
 				<a class="cart-button utility-cart" href="#cart" data-dialog="cart" aria-label="Shopping cart, ${cartCount()} items">${icon("cart")}</a>
 			</div>

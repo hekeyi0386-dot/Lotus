@@ -885,3 +885,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .lang-toggle button:hover { background: linear-gradient(rgba(244, 236, 224, .16), rgba(244, 236, 224, .16)), var(--orange); }
 .lang-toggle button[aria-pressed="true"] { background: #F4ECE0; }
 .lang-toggle button:focus-visible { outline-offset: -3px; }
+
+/* Account: single-line "Sign In / Register", vertically centered with the icon and the rest of the bar */
+.account-display { align-items: center; }
+.account-display-copy { display: flex; align-items: center; gap: 0; line-height: 1; }
+.account-sign-in { display: block; line-height: 1; }
