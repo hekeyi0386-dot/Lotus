@@ -867,9 +867,14 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .account-sign-in, .utility-icon-button, .cart-button.utility-cart { color: #F4EBDE; }
 .utility-link:hover, .utility-location .utility-link:hover, .account-sign-in:hover,
 .utility-icon-button:hover, .cart-button.utility-cart:hover { color: #F4EBDE; opacity: .75; }
-.account-display-icon { border-color: #F4EBDE; }
-.lang-toggle { border-color: #F4EBDE; }
+.account-display-icon { border: 0; }
+.lang-toggle { padding: 0; overflow: hidden; border-color: #F4EBDE; }
+.lang-toggle button { height: 30px; }
 .lang-toggle button { color: #F4EBDE; background: transparent; }
 .lang-toggle button:hover { background: rgba(244, 235, 222, .16); }
-.lang-toggle button[aria-pressed="true"] { color: #F4EBDE; background: var(--forest); }
+.lang-toggle button[aria-pressed="true"] { color: var(--orange); background: #F4EBDE; }
 .lang-toggle button:focus-visible { outline-color: #F4EBDE; }
+
+/* Search button icon: beige, stroke weight matched to header icons (1.8px rendered) */
+.search-form button { color: #F4EBDE; }
+.search-form button svg { stroke-width: 2.4; }
